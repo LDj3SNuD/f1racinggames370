@@ -1,0 +1,3 @@
+plugins { id 'com.android.application' }
+android { namespace 'it.f1racinggames370'; compileSdk 35
+ defaultConfig { applicationId 'it.f1racinggames370'; minSdk 23; targetSdk 35; versionCode 1; versionName '1.0' } }
