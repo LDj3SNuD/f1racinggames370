@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace 'it.f1racinggames'
+    namespace 'it.f1racinggames370'
     compileSdk 35
 
     defaultConfig {
